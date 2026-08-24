@@ -1,0 +1,24 @@
+{
+  "name": "atividade_cachorro_crud",
+  "version": "0.0.1",
+  "description": "Atividade",
+  "homepage": "https://github.com/ellyteo/Atividade_cachorro_CRUD#readme",
+  "bugs": {
+    "url": "https://github.com/ellyteo/Atividade_cachorro_CRUD/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ellyteo/Atividade_cachorro_CRUD.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
